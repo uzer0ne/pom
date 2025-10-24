@@ -16,10 +16,10 @@ import static org.junit.Assert.*;
  *
  * @author insset
  */
-public class RomanConverterServiceImplIT {
+public class RomanConverterServiceImplTest {
     private RomanConverterServiceImpl instance;
     
-    public RomanConverterServiceImplIT() {
+    public RomanConverterServiceImplTest() {
     }
     
     @BeforeClass

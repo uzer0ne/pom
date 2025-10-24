@@ -1,4 +1,4 @@
-// .ui.xml template last modified: 1761246376000
+// .ui.xml template last modified: 1761291372000
 package org.insset.client.calculator.pourcentage;
 
 import com.google.gwt.core.client.GWT;
