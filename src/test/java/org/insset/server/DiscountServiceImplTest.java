@@ -16,7 +16,7 @@ import static org.junit.Assert.*;
  *
  * @author insset
  */
-public class DiscountServiceImplIT {
+public class DiscountServiceImplTest {
 
     @Test
     public void calcule_remise_classique() {
